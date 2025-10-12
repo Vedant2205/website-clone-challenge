@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Kaleo brand palette */
+  --background: #efe5d7; /* cream */
+  --foreground: #171411; /* near-black */
+}
+
+/* Self-host Kaleo fonts from the Webflow CDN for pixel accuracy */
+@font-face {
+  font-family: "Cabinetgrotesk Variable";
+  src: url("https://cdn.prod.website-files.com/685077c466f113761c6d796b/6853fde05fec08f8d467c605_CabinetGrotesk-Variable.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Zodiak Variable";
+  src: url("https://cdn.prod.website-files.com/685077c466f113761c6d796b/6853fdf5a6339fac04043129_Zodiak-Variable.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
 }
 
 @theme inline {
+  /* Colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: #efe5d7;
+  --color-cream-2: #e8ddcc;
+  --color-brand-black: #171411;
+  --color-neutral-222: #222222;
+
+  /* Typography */
+  --font-sans: "Cabinetgrotesk Variable", Georgia, sans-serif;
+  --font-serif: "Zodiak Variable", Georgia, serif;
+  --font-zodiak: "Zodiak Variable", Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Keep light brand regardless of system theme for fidelity */
+    --background: #efe5d7;
+    --foreground: #171411;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Utilities mirroring Webflow spacing primitives */
+@layer utilities {
+  .padding-global {
+    @apply px-5 sm:px-6;
+  }
+  .container-large {
+    @apply w-full max-w-[90vw] mx-auto;
+  }
 }
