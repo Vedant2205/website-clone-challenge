@@ -18,12 +18,10 @@ const Navigation = () => {
   }, []);
 
   const navItems = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Services', href: '#services' },
-    { name: 'Portfolio', href: '#portfolio' },
-    { name: 'Testimonials', href: '#testimonials' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'About us', href: '#about' },
+    { name: 'Events', href: '#events' },
+    { name: 'Directions', href: '#directions' },
+    { name: 'Houses', href: '#houses' },
   ];
 
   const scrollToSection = (href: string) => {
@@ -41,7 +39,7 @@ const Navigation = () => {
       transition={{ duration: 0.6, ease: 'easeOut' }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-neutral-200'
+          ? 'bg-[rgba(247,244,239,0.85)] backdrop-blur-md shadow-lg border-b border-[var(--border)]'
           : 'bg-transparent'
       }`}
     >
@@ -58,7 +56,7 @@ const Navigation = () => {
                 e.preventDefault();
                 scrollToSection('#home');
               }}
-              className="text-2xl lg:text-3xl font-bold text-neutral-900 hover:text-primary-600 transition-colors duration-300"
+              className="text-2xl lg:text-4xl font-bold text-neutral-900 hover:text-primary-600 transition-colors duration-300 font-[var(--font-display)] tracking-tight"
             >
               Kaleo
             </a>
@@ -95,9 +93,9 @@ const Navigation = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="bg-primary-600 text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-primary-700 transition-colors duration-300 shadow-lg hover:shadow-xl"
-              onClick={() => scrollToSection('#contact')}
+              onClick={() => scrollToSection('#book')}
             >
-              Get Started
+              Book a Visit
             </motion.button>
           </div>
 
@@ -143,12 +141,12 @@ const Navigation = () => {
               ))}
               <motion.button
                 className="w-full mt-4 bg-primary-600 text-white px-6 py-3 rounded-full text-base font-medium hover:bg-primary-700 transition-colors duration-300"
-                onClick={() => scrollToSection('#contact')}
+                onClick={() => scrollToSection('#book')}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: navItems.length * 0.1 }}
               >
-                Get Started
+                Book a Visit
               </motion.button>
             </div>
           </motion.div>

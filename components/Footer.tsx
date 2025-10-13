@@ -9,23 +9,21 @@ const Footer = () => {
   };
 
   const footerLinks = {
-    company: [
-      { name: 'About Us', href: '#about' },
-      { name: 'Our Team', href: '#about' },
-      { name: 'Careers', href: '#' },
-      { name: 'Contact', href: '#contact' },
+    visit: [
+      { name: 'Book a Visit', href: '#book' },
+      { name: 'Houses', href: '#houses' },
+      { name: 'Events', href: '#events' },
+      { name: 'Directions', href: '#directions' },
     ],
-    services: [
-      { name: 'Web Design', href: '#services' },
-      { name: 'Web Development', href: '#services' },
-      { name: 'Mobile Apps', href: '#services' },
-      { name: 'SEO', href: '#services' },
+    about: [
+      { name: 'What Lives Here', href: '#about' },
+      { name: 'The Land', href: '#about' },
+      { name: 'The Spirit', href: '#about' },
+      { name: 'The Vision', href: '#about' },
     ],
-    resources: [
-      { name: 'Blog', href: '#' },
-      { name: 'Case Studies', href: '#portfolio' },
-      { name: 'Help Center', href: '#' },
+    info: [
       { name: 'Privacy Policy', href: '#' },
+      { name: 'Terms', href: '#' },
     ],
   };
 
@@ -56,23 +54,22 @@ const Footer = () => {
             </motion.div>
             
             <p className="text-neutral-300 mb-6 leading-relaxed">
-              We create exceptional digital experiences that help businesses grow
-              and succeed in the modern digital landscape.
+              Kaleo is a modern ranch retreat designed for quiet escapes, outdoor living, and meaningful gatherings.
             </p>
 
             {/* Contact Info */}
             <div className="space-y-3 mb-6">
               <div className="flex items-center gap-3 text-neutral-300">
                 <Mail className="w-4 h-4 text-primary-400" />
-                <span className="text-sm">hello@kaleo.com</span>
+                <span className="text-sm">ranch@kaleo.com</span>
               </div>
               <div className="flex items-center gap-3 text-neutral-300">
                 <Phone className="w-4 h-4 text-primary-400" />
-                <span className="text-sm">+1 (555) 123-4567</span>
+                <span className="text-sm">+1 (512) 555-0198</span>
               </div>
               <div className="flex items-center gap-3 text-neutral-300">
                 <MapPin className="w-4 h-4 text-primary-400" />
-                <span className="text-sm">123 Design Street, Creative City</span>
+                <span className="text-sm">Ranch — 1847 Dusty Creek Road, Fredericksburg, TX 78624</span>
               </div>
             </div>
 
@@ -174,7 +171,7 @@ const Footer = () => {
               viewport={{ once: true }}
               className="text-neutral-400 text-sm"
             >
-              © 2024 Kaleo. All rights reserved.
+              © 2024 Kaleo. Developed by Lucas Gusso — Powered by Webflow.
             </motion.p>
 
             <div className="flex items-center gap-6">

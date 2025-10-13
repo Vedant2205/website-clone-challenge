@@ -12,7 +12,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-neutral-50 to-white">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[var(--background)]">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
         <motion.div
@@ -41,7 +41,11 @@ const Hero = () => {
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        {/* Hero image */}
+        <div className="absolute inset-0 -z-10">
+          <img src="/images/hero.jpg" alt="Ranch Photo" className="w-full h-full object-cover" />
+        </div>
         <div className="max-w-4xl mx-auto">
           {/* Badge */}
           <motion.div
@@ -59,13 +63,9 @@ const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-4xl sm:text-5xl lg:text-7xl font-bold text-neutral-900 mb-6 leading-tight"
+            className="text-4xl sm:text-5xl lg:text-7xl font-bold text-neutral-900 mb-6 leading-tight font-[var(--font-display)]"
           >
-            We Create{' '}
-            <span className="bg-gradient-to-r from-primary-600 to-accent-500 bg-clip-text text-transparent">
-              Amazing
-            </span>{' '}
-            Digital Experiences
+            Kaleo
           </motion.h1>
 
           {/* Subheading */}
@@ -73,10 +73,9 @@ const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
-            className="text-lg sm:text-xl lg:text-2xl text-neutral-600 mb-12 max-w-3xl mx-auto leading-relaxed"
+            className="text-lg sm:text-xl lg:text-2xl text-neutral-700 mb-12 max-w-3xl mx-auto leading-relaxed"
           >
-            Transform your ideas into stunning digital solutions. We specialize in creating
-            pixel-perfect designs and seamless user experiences that drive results.
+            Kaleo is a modern ranch retreat designed for quiet escapes, outdoor living, and meaningful gatherings. From scenic views to curated experiences, Kaleo offers a place to slow down, reconnect, and enjoy nature with intention.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -90,9 +89,9 @@ const Hero = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group bg-primary-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-primary-700 transition-all duration-300 shadow-lg hover:shadow-xl flex items-center"
-              onClick={() => scrollToSection('#contact')}
+              onClick={() => scrollToSection('#book')}
             >
-              Start Your Project
+              Book a Visit
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
             </motion.button>
 
@@ -100,12 +99,12 @@ const Hero = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group flex items-center text-neutral-700 hover:text-primary-600 text-lg font-semibold transition-colors duration-300"
-              onClick={() => scrollToSection('#portfolio')}
+              onClick={() => scrollToSection('#about')}
             >
               <div className="w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center mr-3 group-hover:shadow-xl transition-shadow duration-300">
                 <Play className="w-5 h-5 ml-1" />
               </div>
-              Watch Our Work
+              Discover
             </motion.button>
           </motion.div>
 
@@ -117,10 +116,10 @@ const Hero = () => {
             className="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto"
           >
             {[
-              { number: '150+', label: 'Projects Completed' },
-              { number: '98%', label: 'Client Satisfaction' },
-              { number: '5+', label: 'Years Experience' },
-              { number: '24/7', label: 'Support Available' },
+              { number: '—', label: 'Open fields' },
+              { number: '—', label: 'Quiet mornings' },
+              { number: '—', label: 'Horses at dawn' },
+              { number: '—', label: 'Smoke at dusk' },
             ].map((stat, index) => (
               <motion.div
                 key={stat.label}

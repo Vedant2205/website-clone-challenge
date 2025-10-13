@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,11 +12,24 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const playfairDisplay = Playfair_Display({
+  variable: "--font-display",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "Kaleo - Creative Agency Template",
-  description: "A modern, pixel-perfect creative agency template built with Next.js, TypeScript, and Tailwind CSS",
-  keywords: ["creative agency", "portfolio", "design", "development", "template"],
-  authors: [{ name: "Kaleo Template" }],
+  title: "Kaleo — Modern Ranch Retreat",
+  description:
+    "Kaleo is a modern ranch retreat designed for quiet escapes, outdoor living, and meaningful gatherings.",
+  keywords: [
+    "Kaleo",
+    "ranch",
+    "retreat",
+    "outdoor living",
+    "gatherings",
+    "Texas",
+  ],
+  authors: [{ name: "Kaleo" }],
 };
 
 export const viewport = {
@@ -32,7 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable} antialiased`}
       >
         {children}
       </body>

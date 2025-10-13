@@ -31,8 +31,49 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 lg:py-32 bg-neutral-50">
+    <section id="about" className="py-20 lg:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Main heading and description */}
+        <div className="text-center mb-16">
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-900 mb-8 font-[var(--font-display)] leading-tight">
+            Kaleo is more than a home — it's a living rhythm.
+          </h2>
+          <p className="text-xl lg:text-2xl text-neutral-700 max-w-4xl mx-auto leading-relaxed">
+            Open fields. Wooden fences weathered by time. Horses grazing at dawn. Smoke curling from the hearth as dusk settles in.
+          </p>
+        </div>
+        
+        {/* Introduction Gallery */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative overflow-hidden rounded-2xl"
+          >
+            <img src="/images/intro1.jpg" alt="Ranch Photo 1" className="w-full h-80 object-cover" />
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="relative overflow-hidden rounded-2xl"
+          >
+            <img src="/images/intro2.jpg" alt="Ranch Photo 2" className="w-full h-80 object-cover" />
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="relative overflow-hidden rounded-2xl"
+          >
+            <img src="/images/intro3.jpg" alt="Ranch Photo 3" className="w-full h-80 object-cover" />
+          </motion.div>
+        </div>
+        
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Left Column - Content */}
           <motion.div
